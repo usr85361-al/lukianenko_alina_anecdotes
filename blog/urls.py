@@ -1,9 +1,7 @@
-from django.contrib.auth import views as auth_views
-from django.urls import path
-
+from django.conf.urls import url
 from . import views
 
 urlpatterns = [
-    path("", views.index, name="index"),
-    path("author", views.author, name = "author")
+    url(r'^$', views.index, name='index'),
+    url(r'^author/$', views.author, name='author'),
 ]
